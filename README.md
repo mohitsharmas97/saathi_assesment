@@ -1,10 +1,6 @@
 # Saathi – Ask Kundali
 
 <p align="center">
-  **Your Personal Spiritual Guidance Experience**
-</p>
-
-<p align="center">
   A React Native application built with Expo, designed to provide a simple and interactive Kundali question-and-answer experience.
 </p>
 
@@ -23,6 +19,8 @@
 **Saathi – Ask Kundali** is a mobile UI project that provides an interactive experience for exploring Kundali-related questions, answers, remedies, and spiritual guidance.
 
 The application focuses on a clean interface, smooth interactions, and an easy-to-use answer card design.
+
+
 <img width="716" height="1600" alt="WhatsApp Image 2026-11-30 at 9 24 46 PM" src="https://github.com/user-attachments/assets/30368854-c18d-436b-bc70-90c068344934" />
 
 
