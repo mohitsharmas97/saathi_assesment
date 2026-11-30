@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "saathi-ask-card-working",
+    "slug": "saathi-ask-card-working",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "saathi",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
