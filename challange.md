@@ -1,4 +1,1 @@
-The main challenge was matching the design and making all the buttons and interactions work properly in React Native.
-
-I would improve the UI spacing and animations to make the experience smoother.
-
+The main challenge was implementing all the required interactions while keeping the UI close to the provided design reference. Debugging button functionality and handling Expo setup issues also took some time. I would improve the animations and spacing further to make the app smoother and more polished.
